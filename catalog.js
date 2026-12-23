@@ -1,0 +1,30 @@
+/* DARTS LAB — verified soft-tip player models, 2026-12-23.
+   Specifications and images reference manufacturer/product pages. */
+const BARRELS = [
+['rs10','村松 治樹','TARGET','RISING SUN G10','RISING SUN',21.5,45,7.4,95,'2025-11-22',22800,'ブルーDLCとゴールドの組み合わせ。後方にグリップ加工。','https://www.target-darts.jp/product/680/','https://www.target-darts.jp/wp-content/uploads/2026/09/MAIN-5-1024x1024.jpg'],
+['rs105','村松 治樹','TARGET','RISING SUN G10.5','RISING SUN',21.5,45,7.45,95,'2026-07-10',22800,'後方重心。リングカットとくぼみを採用。','https://www.target-darts.jp/product/671/','https://www.target-darts.jp/wp-content/uploads/2026/09/MAIN-4-1024x1024.jpg'],
+['rs8','村松 治樹','TARGET','RISING SUN G8','RISING SUN',20,45,7.4,90,'2024-01-30',16800,'G8世代のモデル。','https://www.target-darts.jp/shopdetail/000000002247/',''],
+['mir6','村松 未来（鈴木未来）','TARGET','THE MIRACLE G6','THE MIRACLE',21.5,49,7,90,'',22800,'深めのリングカットと複合カット。','https://shop.target-darts.jp/shopdetail/000000002445/ct116/page1/order/','https://makeshop-multi-images.akamaized.net/targetdarts/itemimages/0000000024452_Y1CnLoM.jpg'],
+['mir7','村松 未来（鈴木未来）','TARGET','THE MIRACLE G7','THE MIRACLE',21.5,50,7,95,'2025-09-06',22800,'後方にグリッド状のカット、前方にテーパーとリング。','https://shop.target-darts.jp/shopdetail/000000002615/ct116/page1/order/','https://makeshop-multi-images.akamaized.net/targetdarts/itemimages/0000000026152_lOP3MHI.jpg'],
+['mir75','村松 未来（鈴木未来）','TARGET','THE MIRACLE G7.5','THE MIRACLE',19,50,7,95,'2026-04-28',22800,'G7の寸法を引き継ぎ、19gに軽量化。','https://shop.target-darts.jp/shopdetail/000000002682/ct116/page1/order/','https://makeshop-multi-images.akamaized.net/targetdarts/itemimages/0000000026822_7t4bOkM.jpg'],
+['end1','佐藤 かす美','TARGET','ENDEAVOUR G1','ENDEAVOUR',18.5,48,6.8,90,'2024-02-10',15800,'紫色の装飾とリングカット。','https://top.target-darts.jp/news/153',''],
+['end2','佐藤 かす美','TARGET','ENDEAVOUR G2','ENDEAVOUR',20,48,6.8,90,'2025-04-19',18480,'ストレート形状。リングカットとタイガー柄。','https://shop.target-darts.jp/shopdetail/000000002536/','https://makeshop-multi-images.akamaized.net/targetdarts/itemimages/0000000025362_MMO0TG5.jpg'],
+['end2max','佐藤 かす美','TARGET','ENDEAVOUR G2 MAX','ENDEAVOUR',21.5,48,7.2,90,'2025-09-20',18480,'G2より太く重いMAXモデル。','https://shop.target-darts.jp/shopdetail/000000002623/','https://makeshop-multi-images.akamaized.net/targetdarts/itemimages/0000000026232_RUpngQT.jpg'],
+['end3','佐藤 かす美','TARGET','ENDEAVOUR G3','ENDEAVOUR',19,42,7.2,90,'2026-04-28',22800,'全長を短縮した太めのストレート。星の意匠。','https://www.target-darts.jp/product/718/','https://www.target-darts.jp/wp-content/uploads/2026/09/MAIN-9-1024x1024.jpg'],
+['rap6','西谷 譲二','TARGET','RAPTOR G6','RAPTOR',18,44,6.6,90,'2025-08-09',19800,'ストレート形状。異なる2つのグリップ領域。','https://shop.target-darts.jp/shopdetail/000000002604/','https://makeshop-multi-images.akamaized.net/targetdarts/itemimages/0000000026042_8xpAIC1.jpg'],
+['rap7','西谷 譲二','TARGET','RAPTOR G7','RAPTOR',18,44,6.8,90,'2026-12-14',19800,'G6より最大径が0.2mm太い。ローズゴールドの意匠。','https://www.target-darts.jp/product/4647/','https://www.target-darts.jp/wp-content/uploads/2026/12/MAIN-6-1024x1024.jpg'],
+['xeno1','酒井 素','TARGET','XENO G1','XENO',19,45.2,7,90,'2026-04-28',19800,'前方テーパー、後方シャークカット。緑色の装飾。','https://shop.target-darts.jp/shopdetail/000000002669/','https://makeshop-multi-images.akamaized.net/targetdarts/itemimages/0000000026692_QY3fOeB.jpg'],
+['versus','酒井 素','Unicorn','Versus','Versus',21,42,7.2,95,'',null,'Unicorn時代のシグネチャーモデル。','https://prizmdarts.com/item/barrel/_versus/',''],
+['mayo7','森田 真結子','TARGET','MAYO G7','MAYO',18,41,7.2,90,'2025-08-30',19800,'トランプのスートを取り入れた加工。','https://shop.target-darts.jp/shopdetail/000000002613/ct159/page1/order/','https://makeshop-multi-images.akamaized.net/targetdarts/itemimages/000000002613_1_UkhXkpR.jpg'],
+['pyro11','星野 光正','TARGET','PYRO G11 限定カラー','PYRO',17,39,7.6,90,'2025-07-12',null,'短く太めのトルピード形状、チェーンを模したカット。','https://www.target-darts.jp/product/1778/','https://www.target-darts.jp/wp-content/uploads/2026/09/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%81%AE%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3-2026-09-30T115852.462.png'],
+['gom15','山田 勇樹','TRiNiDAD','GOMEZ TYPE15 20g','GOMEZ',20,52,7,90,'',null,'後方テーパーとリングカットの20gモデル。','https://e-tri.jp/barrel/info.cgi?id=275','https://e-tri.jp/img/barrels/275/gomez_type15_20g_barrel.jpg'],
+['gom16','山田 勇樹','TRiNiDAD','GOMEZ TYPE16','GOMEZ',22.6,52,7,90,'',null,'52mmのロングバレル。ダブルリングカット。','https://e-tri.jp/barrel/info.cgi?id=303','https://e-tri.jp/img/barrels/303/gomez_type16_barrel.jpg'],
+['gom1620','山田 勇樹','TRiNiDAD','GOMEZ TYPE16 20g','GOMEZ',20,52,7,90,'',null,'TYPE16の20gバリエーション。','https://e-tri.jp/barrel/info.cgi?id=335','https://e-tri.jp/img/barrels/335/gomez_type16_20g_barrel.jpg'],
+['ric1','浅田 斉吾','TRiNiDAD','RICARDO','RICARDO',22,48,7,90,'',null,'シャークカットと縦方向の加工を組み合わせる。','https://e-tri.jp/barrel/info.cgi?id=239','https://e-tri.jp/img/barrels/239/ricardo_barrel.jpg'],
+['ric3','浅田 斉吾','TRiNiDAD','RICARDO TYPE3','RICARDO',21,44,7.6,90,'',null,'多角形カット。初代より短く最大径が大きい。','https://e-tri.jp/barrel/info.cgi?id=336','https://e-tri.jp/img/barrels/336/ricardo_type3_barrel.jpg'],
+['kid2','後藤 智弥','TRiNiDAD','KID TYPE2','KID',20,50,6.8,95,'',null,'セミフロント重心、ダブルリングとドットカット。','https://e-tri.jp/barrel/info.cgi?id=254','https://e-tri.jp/img/barrels/254/kid_type2_barrel.jpg'],
+['kid2st','後藤 智弥','TRiNiDAD','KID TYPE2 ST','KID',19,53,6.2,90,'',null,'細長いストレート形状。ダブルリングとドット加工。','https://e-tri.jp/barrel/info.cgi?id=273','https://e-tri.jp/img/barrels/273/kid_type2_st_barrel.jpg'],
+['kid3evo','後藤 智弥','TRiNiDAD','KID TYPE3 EVO','KID',21.5,46,6.8,95,'',null,'スティールモデルを基にした形状と前方の縦カット。','https://e-tri.jp/barrel/info.cgi?id=333','https://e-tri.jp/img/barrels/333/kid_type3_evo_barrel.jpg'],
+['effortdlc','大和久 明彦','DYNASTY / TRIPLEIGHT','effort DLC','effort',20,48,6.8,90,'',null,'三角形状のカットとナットカット、DLC加工。','https://www.tito-shop.com/product/detail/ba-dyn-000-2010061003870','']
+].map(([id,player,brand,name,series,weight,length,diameter,tungsten,date,price,description,source,image])=>({id,player,brand,name,series,weight,length,diameter,tungsten,date,price,description,source,image}));
+const barrelById=id=>BARRELS.find(p=>p.id===id);
